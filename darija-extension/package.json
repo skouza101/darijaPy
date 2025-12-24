@@ -1,0 +1,26 @@
+{
+  "name": "darija-language",
+  "displayName": "Darija Language Support",
+  "description": "Syntax highlighting for the Darija programming language",
+  "icon": "icon.png",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [{
+      "id": "darija",
+      "aliases": ["Darija", "darija"],
+      "extensions": [".drj"],
+      "configuration": "./language-configuration.json"
+    }],
+    "grammars": [{
+      "language": "darija",
+      "scopeName": "source.darija",
+      "path": "./syntaxes/darija.tmLanguage.json"
+    }]
+  }
+}

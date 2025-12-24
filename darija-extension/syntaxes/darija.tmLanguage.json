@@ -1,0 +1,71 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "Darija",
+  "patterns": [
+    {
+      "include": "#keywords"
+    },
+    {
+      "include": "#strings"
+    },
+    {
+      "include": "#comments"
+    },
+    {
+      "include": "#functions"
+    },
+    {
+      "include": "#numbers"
+    }
+  ],
+  "repository": {
+    "keywords": {
+      "patterns": [
+        {
+          "name": "keyword.control.darija",
+          "match": "\\b(ila|wla|wla_ila|ma_hadd|li_kull|men|wa|aw|layssa|machi|nhi|kemmel|pass|rje3|jib|jarreb|khta|f)\\b"
+        },
+        {
+          "name": "keyword.other.darija",
+          "match": "\\b(nou3|dalla)\\b"
+        },
+        {
+          "name": "constant.language.darija",
+          "match": "\\b(sah|ghalet|walo)\\b"
+        },
+        {
+          "name": "support.function.builtin.darija",
+          "match": "\\b(kteb)\\b"
+        }
+      ]
+    },
+    "strings": {
+      "name": "string.quoted.double.darija",
+      "begin": "\"",
+      "end": "\"",
+      "patterns": [
+        {
+          "name": "constant.character.escape.darija",
+          "match": "\\\\."
+        }
+      ]
+    },
+    "comments": {
+      "name": "comment.line.number-sign.darija",
+      "match": "#.*$"
+    },
+    "functions": {
+      "match": "\\b([a-zA-Z_][a-zA-Z0-9_]*)\\s*\\(",
+      "captures": {
+        "1": {
+          "name": "entity.name.function.darija"
+        }
+      }
+    },
+    "numbers": {
+      "name": "constant.numeric.darija",
+      "match": "\\b\\d+(\\.\\d+)?\\b"
+    }
+  },
+  "scopeName": "source.darija"
+}

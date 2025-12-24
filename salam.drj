@@ -1,0 +1,11 @@
+x = 100
+kteb(x)
+kteb("Mar7ba bi jame3")
+ila x > 10:
+    kteb("x is greater than 10")
+wla_ila x == 10:
+    kteb("x is equal to 10")
+wla_ila x < 10:
+    kteb("x is less than 10")
+wla:
+    kteb("x is not greater than 10")
